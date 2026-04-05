@@ -1,0 +1,16 @@
+# Root workspace ignores
+.vscode/
+
+# Backend runtime and dependencies
+backend/.env
+backend/vendor/
+backend/node_modules/
+backend/public/storage/
+backend/storage/logs/*.log
+
+# Frontend dependencies
+frontend/node_modules/
+
+# OS/editor
+.DS_Store
+Thumbs.db

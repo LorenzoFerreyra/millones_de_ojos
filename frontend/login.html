@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>80 M - Iniciar sesion</title>
+
+    <link href="vendors/bower_components/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #3c3f43;
+            background: #f2f2f2;
+        }
+
+        .login-screen {
+            min-height: 100vh;
+            display: flex;
+        }
+
+        .left-panel,
+        .right-panel {
+            width: 50%;
+            min-height: 100vh;
+        }
+
+        .left-panel {
+            background: #6e6e6e;
+            color: #fff;
+            padding: 56px 60px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            max-width: 560px;
+        }
+
+        .feature-list li {
+            display: flex;
+            gap: 18px;
+            font-size: 34px;
+            line-height: 1.3;
+            font-weight: 700;
+            margin-bottom: 38px;
+        }
+
+        .feature-list i {
+            width: 34px;
+            margin-top: 3px;
+            text-align: center;
+            font-size: 31px;
+        }
+
+        .right-panel {
+            background: #fff;
+            padding: 32px 54px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 26px;
+            align-items: flex-start;
+            margin-bottom: 18px;
+        }
+
+        .field-group {
+            display: flex;
+            flex-direction: column;
+            min-width: 280px;
+            flex: 1;
+        }
+
+        .field-group input {
+            height: 52px;
+            border: none;
+            background: #e9edf3;
+            padding: 0 16px;
+            color: #36424f;
+            font-size: 18px;
+        }
+
+        .forgot-link {
+            margin-top: 8px;
+            font-size: 16px;
+            color: #6f7882;
+            text-decoration: none;
+        }
+
+        .btn-login {
+            min-width: 180px;
+            height: 52px;
+            border: 1px solid #d18496;
+            background: transparent;
+            color: #b34c69;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        .quote {
+            margin-top: 105px;
+            color: #3e444b;
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .quote-icon {
+            font-size: 98px;
+            line-height: 0.8;
+            font-weight: 700;
+        }
+
+        .quote-text {
+            font-size: 58px;
+            line-height: 1.08;
+            margin: 0;
+            font-weight: 700;
+            max-width: 920px;
+        }
+
+        .quote-author {
+            margin: 28px 0 0;
+            font-size: 54px;
+            color: #3f4c5a;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        .social {
+            margin-top: 58px;
+            max-width: 360px;
+        }
+
+        .social-title {
+            margin: 0 0 16px;
+            font-size: 16px;
+            color: #8c8c8c;
+            font-weight: 600;
+        }
+
+        .btn-google {
+            width: 100%;
+            height: 52px;
+            border: none;
+            background: #7f7f7f;
+            color: #fff;
+            font-size: 46px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .or-label {
+            margin: 12px 0 16px;
+            color: #8c8c8c;
+            font-size: 20px;
+        }
+
+        .btn-register {
+            width: 100%;
+            height: 48px;
+            border: none;
+            background: #f10f0f;
+            color: #fff;
+            font-size: 29px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 1200px) {
+            .feature-list li {
+                font-size: 24px;
+            }
+
+            .quote-text {
+                font-size: 40px;
+            }
+
+            .quote-author {
+                font-size: 34px;
+            }
+
+            .btn-login {
+                font-size: 20px;
+            }
+
+            .btn-register {
+                font-size: 22px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .login-screen {
+                flex-direction: column;
+            }
+
+            .left-panel,
+            .right-panel {
+                width: 100%;
+                min-height: auto;
+            }
+
+            .left-panel {
+                padding: 32px 24px;
+            }
+
+            .right-panel {
+                padding: 28px 20px 36px;
+            }
+
+            .form-row {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .field-group {
+                min-width: 100%;
+            }
+
+            .quote {
+                margin-top: 42px;
+            }
+
+            .quote-icon {
+                font-size: 58px;
+            }
+
+            .quote-text {
+                font-size: 28px;
+            }
+
+            .quote-author {
+                font-size: 24px;
+            }
+
+            .social {
+                max-width: none;
+                margin-top: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="login-screen">
+        <section class="left-panel">
+            <ul class="feature-list">
+                <li>
+                    <i class="fa fa-address-card"></i>
+                    <span>Recordarnos que hacen y como votan los politicos.</span>
+                </li>
+                <li>
+                    <i class="fa fa-user"></i>
+                    <span>Generar un perfil de representatividad entre el usuario y los politicos.</span>
+                </li>
+                <li>
+                    <i class="fa fa-share-square-o"></i>
+                    <span>Facilitar y estimular la participacion e interes en la politica mediante la informacion ordenada y objetiva.</span>
+                </li>
+                <li>
+                    <i class="fa fa-archive"></i>
+                    <span>Favorecer la toma de decision responsable e informada.</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="right-panel">
+            <div class="form-row">
+                <div class="field-group">
+                    <input type="text" id="login-email" value="admin@heyluk.com" aria-label="email">
+                </div>
+
+                <div class="field-group">
+                    <input type="password" id="login-password" value="123456" aria-label="password">
+                    <a class="forgot-link" href="#">Olvidaste tu contrasenia?</a>
+                </div>
+
+                <button class="btn-login" id="btn-login" type="button">Iniciar sesion</button>
+            </div>
+
+            <div class="quote">
+                <div class="quote-icon">&#8220;</div>
+                <div>
+                    <p class="quote-text">Son nuestras elecciones, mucho mas que nuestras habilidades, las que muestran lo que realmente somos.</p>
+                    <p class="quote-author">Albus Dumbledore, Harry Potter</p>
+                </div>
+            </div>
+
+            <div class="social">
+                <p class="social-title">Inicia sesion con tus redes</p>
+                <button type="button" class="btn-google">G</button>
+                <div class="or-label">o</div>
+                <button type="button" class="btn-register">Crea nueva cuenta</button>
+                <p id="login-feedback" class="social-title" style="margin-top: 12px; color: #cf2b2b;"></p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('btn-login').addEventListener('click', function () {
+            var email = document.getElementById('login-email').value;
+            var password = document.getElementById('login-password').value;
+            var feedback = document.getElementById('login-feedback');
+
+            feedback.textContent = 'Validando usuario...';
+
+            fetch('http://127.0.0.1:8000/api/login', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    email: email,
+                    password: password
+                })
+            })
+            .then(function (res) {
+                return res.json().then(function (json) {
+                    return {
+                        status: res.status,
+                        data: json
+                    };
+                });
+            })
+            .then(function (result) {
+                if (result.status !== 200 || !result.data.ok) {
+                    feedback.textContent = result.data.message || 'No se pudo iniciar sesion.';
+                    return;
+                }
+
+                localStorage.setItem('mdo_user_id', result.data.user.id);
+                localStorage.setItem('mdo_user_alias', result.data.user.Alias || '');
+                localStorage.setItem('mdo_user_email', result.data.user.Email || '');
+
+                feedback.textContent = '';
+                window.location.href = 'index.html#/categories';
+            })
+            .catch(function () {
+                feedback.textContent = 'Error de conexion con el backend.';
+            });
+        });
+    </script>
+</body>
+</html>

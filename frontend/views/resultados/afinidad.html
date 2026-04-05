@@ -1,0 +1,40 @@
+<section id="content">
+    <div class="container">
+        <div class="block-header">
+            <h2>Tu Afinidad</h2>
+            <ul class="actions">
+            </ul>
+    
+        </div>
+ <span ng-repeat="unaAfinidad in afinidades">
+        <div class=" col-xs-12 col-md-3">
+        <div class="card profile-view">
+            <div class="pv-header pv-solid bgm-{{ unaAfinidad.colorPartido }}">
+                <img ng-src="{{urlApi}}/images/{{ unaAfinidad.imagenPolitico }}" class="pv-main" alt="">
+            </div>
+
+            <div class="pv-body">
+                <h2>{{ unaAfinidad.apellidosPolitico }}, {{ unaAfinidad.nombresPolitico }}</h2>
+                <uib-progressbar max="100" value="unaAfinidad.afinidad" class="progress-striped active progress-lg">
+                    <span style="color:white; white-space:nowrap;">{{unaAfinidad.afinidad}}%</span>
+                </uib-progressbar>
+    
+                <small>Partido: {{ unaAfinidad.nombrePartido }}</small>
+
+<!--                <ul class="pv-contact">
+                    <li><i class="zmdi zmdi-pin"></i> Partido</li>
+                    <li><i class="zmdi zmdi-phone"></i></li>
+                </ul>
+
+                <ul class="pv-follow">
+                    <li>589 Followers</li>
+                    <li>8545 Followings</li>
+                </ul>-->
+
+                <!--<a href="" class="pv-follow-btn">Follow</a>-->
+            </div>
+        </div>
+    </div>
+ </span>
+    </div>
+</section>

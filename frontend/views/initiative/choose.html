@@ -1,0 +1,41 @@
+<section id="content">
+    <div class="container">
+        <div class="block-header">
+            <h2>Temas</h2>
+            <ul class="actions">
+            </ul>
+             <uib-progressbar max="max" value="dynamic"><span style="color:white; white-space:nowrap;">{{dynamic}} / {{max}}</span></uib-progressbar>
+    
+        </div>
+
+        <div class="row">
+            <span ng-repeat="unaIniciativa in iniciativasMostrando">
+                <div class="col-sm-6 col-md-4 col-xs-12">
+                    <div class="card animated bounceIn" id="proyecto-{{unaIniciativa.idProyecto}}">
+                        <div class="card-header ch-alt m-b-20 text-center   ">
+                            <h2>{{unaIniciativa.tituloProyecto}}<small>Te representa</small></h2>
+
+
+                            <button class="btn bgm-red btn-float waves-effect"
+                                    ng-click="noMeRepresenta(unaIniciativa)" ><i class="zmdi zmdi-close"></i></button>
+                            <button class="btn bgm-green btn-float waves-effect" style="left: 25px;"
+                                    ng-click="meRepresenta(unaIniciativa)"><i class="zmdi zmdi-check"></i></button>
+                        </div>
+
+                        <div class="card-body card-padding">
+                            {{unaIniciativa.descripcionProyecto}}
+                        </div>
+                        <div class="card-footer ch-alt p-20 card-padding">
+                            <button class="btn bgm-orange waves-effect btn-block"
+                                    ng-click="noOpino(unaIniciativa)">No opinar. Siguiente <i class="fa fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </span>
+            <a ng-href="#/afinidad" href="#/afinidad" class="btn btn-block btn-info" ng-show="mostrarBotonResultado" >MOSTRAR RESULTADO
+                <i class="zmdi zmdi-check-all"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
